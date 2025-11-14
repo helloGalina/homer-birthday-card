@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>С Днем Рождения от Гомера!</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="start-screen" id="startScreen">
+    <button id="startBtn" class="start-btn">МММ... СТАРТ!</button>
+  </div>
+
+  <div class="flash" id="flash"></div>
+
+  <div class="scene hidden" id="scene">
+    <img src="assets/homer1.png" alt="Homer Simpson" class="homer">
+    <h1 class="title" id="birthdayText"></h1>
+    <div id="donuts"></div>
+    <div id="confetti"></div>
+    <button id="startAgainBtn" class="start-btn hidden">ЕЩЁ ПОНЧИК!</button>
+  </div>
+
+  <audio id="sound-doh" src="assets/woohoo.mp3"></audio>
+  <audio id="sound-music" src="assets/birthday.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
