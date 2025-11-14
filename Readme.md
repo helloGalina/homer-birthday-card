@@ -8,7 +8,7 @@
 
 ## Демо
 
-[Открыть открытку](https://github.com/helloGalina/homer-birthday-card.git)
+[Открыть открытку](https://hellogalina.github.io/homer-birthday-card/)
 
 ---
 
